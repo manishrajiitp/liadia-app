@@ -7,7 +7,8 @@ This page only holds the Lia-Dia app file for Android. Please download it from t
 **https://liadia.spendwiseindia.com**
 
 - Free. No ads. No login needed.
-- English, हिन्दी and தமிழ்
+- Speak in 6 languages: Hindi, English, Tamil, Telugu, Bengali and Marathi
+- Read the app in 3: English, हिन्दी and தமிழ்
 - Android 7 or newer
 
 Every version is under **Releases**. A real Lia-Dia never asks to read your SMS, your notifications or your screen.
